@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://sling001"]
+
+[ext_resource type="Script" path="res://scripts/slingshot.gd" id="1_sling"]
+
+[node name="Slingshot" type="Node2D"]
+script = ExtResource("1_sling")
+
+[node name="TrajectoryLine" type="Line2D" parent="."]
+width = 3.0
+default_color = Color(1, 1, 1, 0.5)
+
+[node name="AimRayCast" type="RayCast2D" parent="."]
+enabled = false
+collision_mask = 5

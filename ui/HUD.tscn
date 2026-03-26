@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=3 uid="uid://hud001"]
+
+[ext_resource type="Script" path="res://scripts/hud.gd" id="1_hud"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="ShotLabel" type="Label" parent="."]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 300.0
+offset_bottom = 60.0
+theme_override_font_sizes/font_size = 36
+text = "Shots: 0/0"
+
+[node name="RestartButton" type="Button" parent="."]
+offset_left = 920.0
+offset_top = 10.0
+offset_right = 1060.0
+offset_bottom = 70.0
+custom_minimum_size = Vector2(140, 60)
+text = "Restart"
